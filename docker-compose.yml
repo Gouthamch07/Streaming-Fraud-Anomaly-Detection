@@ -1,6 +1,6 @@
 services:
   redpanda:
-    image: https://redpanda.com
+    image: docker.redpanda.com/redpandadata/redpanda:latest
     container_name: redpanda
     command:
       - redpanda
@@ -27,7 +27,7 @@ services:
       retries: 5
 
   redpanda-console:
-    image: https://redpanda.com
+    image: docker.redpanda.com/redpandadata/console:latest
     container_name: redpanda-console
     depends_on:
       redpanda:
