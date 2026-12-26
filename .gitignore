@@ -1,0 +1,44 @@
+# Python & Virtual Environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Data Lakehouse Layers (Never commit large raw/bronze/silver/gold datasets)
+data/
+*.csv
+*.parquet
+*.duckdb
+*.duckdb.wal
+
+# Model Binaries & Serialized Pipelines (Keep model_manifest.json tracked for portfolio metrics!)
+artifacts/*.onnx
+artifacts/*.joblib
+artifacts/*.pkl
+
+# Environment & Secrets
+.env
+.env.local
+*.pem
+*.key
+
+# macOS & IDE Files
+.DS_Store
+.AppleDouble
+.LSOverride
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs & Docker Volumes
+*.log
+logs/
+redpanda-data/
+redis-data/

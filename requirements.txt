@@ -1,0 +1,28 @@
+# Data Engineering & Lakehouse (Out-of-Core / Low RAM)
+duckdb>=1.1.0
+polars>=1.9.0
+pyarrow>=17.0.0
+pandas>=2.2.0
+numpy>=1.26.0
+
+# Streaming & Online Feature Store
+confluent-kafka>=2.5.0
+redis>=5.1.0
+
+# Machine Learning & ONNX Export
+scikit-learn>=1.5.0
+lightgbm>=4.5.0
+onnx>=1.16.0
+skl2onnx>=1.17.0
+onnxmltools>=1.12.0
+onnxruntime>=1.19.0
+
+# Serving & API
+fastapi>=0.115.0
+uvicorn[standard]>=0.31.0
+pydantic>=2.9.0
+requests>=2.32.0
+
+# Observability & Testing (Milestone 3)
+prometheus-client>=0.21.0
+pytest>=8.3.0
